@@ -1,0 +1,35 @@
+# Angkor Mystery - Quick Controls Reference
+
+## Movement
+```
+    W / Up
+      |
+A / Left - D / Right
+      |
+   S / Down
+```
+
+## Skills
+Each skill performs an animation, temporarily stops movement, and then enters cooldown.
+
+```
+Press Key    Skill Name      Cooldown
+-------------------------------------
+E            Sword Slash     3 seconds
+Q            Spin Slash      3 seconds
+X            Healing Aura    5 seconds
+```
+
+## Basic Attack
+- SPACE - Basic attack in the current facing direction
+- Left mouse click - Basic attack toward the mouse cursor
+
+## General
+- ESC - Exit game
+- ENTER - Start game from main menu
+
+## Tips
+- Move with WASD or arrow keys.
+- Use SPACE or left click for the basic attack.
+- Use E, Q, and X for character skills.
+- Skills must finish cooldown before they can be used again.
